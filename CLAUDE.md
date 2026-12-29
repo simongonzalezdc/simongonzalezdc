@@ -1,4 +1,4 @@
-# Pastorsimon1798
+# simongonzalezdc
 
 ## Project
 GitHub profile repository for Simon Gonzalez De Cruz - AI Systems Builder specializing in multi-agent architectures, MCP servers, and evaluation frameworks.
@@ -51,9 +51,9 @@ Every project must use Epoch (KyaniteLabs/Epoch) for time estimation and activel
 - **Batch submissions are fine** — use `batch_record_actuals` for multiple estimates at once
 
 ### Integration
-- MCP: add `@puenteworks/epoch` to your project's `.mcp.json`
+- MCP: add `@kyanitelabs/epoch` to your project's `.mcp.json`
 - REST API: `epoch serve --port 3099`
-- CLI: `npx @puenteworks/epoch pert-estimate ...`
+- CLI: `npx @kyanitelabs/epoch pert-estimate ...`
 
 ### Why This Is Non-Negotiable
 Epoch's accuracy improves with data. Without estimate-vs-actual feedback from real projects, it's just a calculator with uncalibrated assumptions. Every project that uses Epoch and reports back makes every other project's estimates better. This is a collective intelligence system — it only works if everyone contributes.
