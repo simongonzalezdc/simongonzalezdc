@@ -1,191 +1,150 @@
 <p align="center">
   <a href="https://kyanitelabs.tech">
-    <img src="https://kyanitelabs.tech/static/brand/hero_crystal_workbench_1672x941.png" alt="Kyanite Labs crystal workbench: AI tools, MCP servers, and creative software" width="100%">
+    <img src="https://kyanitelabs.tech/static/brand/hero_crystal_workbench_1672x941.png" alt="KyaniteLabs crystal workbench — local AI inference, MCP servers, and creative software" width="100%" />
   </a>
 </p>
 
-# Simon Gonzalez De Cruz - AI Systems Builder
+<h1 align="center">Simon Gonzalez De Cruz</h1>
 
-**TL;DR:** Simon Gonzalez De Cruz (profile) — GitHub profile README — builder, PuenteWorks / Kyanite Labs. Best for visitors learning who Simon is and what he builds.
+<p align="center">
+  <strong>Local AI systems, MCP servers, and domain software built to survive contact with real work.</strong><br />
+  Founder of <a href="https://kyanitelabs.tech">KyaniteLabs</a> &middot; Principal at <a href="https://puenteworks.com">PuenteWorks</a> &middot; Long Beach, CA &middot; Active December 2026
+</p>
 
-**AI systems builder · MCP server developer · product-minded automation engineer · Long Beach, CA**
+<p align="center">
+  <a href="#what-i-build">Projects</a> &middot;
+  <a href="#try-something-in-30-seconds">Try in 30s</a> &middot;
+  <a href="#selected-lab-notes">Lab Notes</a> &middot;
+  <a href="#background">Background</a> &middot;
+  <a href="#common-questions">FAQ</a>
+</p>
 
-I build practical AI tools that survive contact with real workflows: Model Context Protocol servers, agent-facing CLIs, repo-native product surfaces, launch docs, evaluation loops, and domain software for people doing messy creative or operational work. My current work lives primarily at [Kyanite Labs](https://github.com/KyaniteLabs), where I build open-source MCP servers and AI tools for video editing, localization, estimation, creative coding, and domain-specific software.
+<p align="center">
+  <a href="https://github.com/KyaniteLabs"><img src="https://img.shields.io/badge/KyaniteLabs-GitHub-2f6fed?style=flat-square&logo=github&logoColor=white" alt="KyaniteLabs on GitHub" /></a>
+  <a href="https://kyanitelabs.tech"><img src="https://img.shields.io/badge/kyanitelabs.tech-Lab%20%26%20Notes-0f766e?style=flat-square" alt="KyaniteLabs website" /></a>
+  <a href="https://puenteworks.com"><img src="https://img.shields.io/badge/puenteworks.com-Consulting-1e293b?style=flat-square" alt="PuenteWorks website" /></a>
+  <a href="https://www.youtube.com/@KyaniteLabs"><img src="https://img.shields.io/badge/YouTube-@KyaniteLabs-dc2626?style=flat-square&logo=youtube&logoColor=white" alt="KyaniteLabs on YouTube" /></a>
+  <a href="https://x.com/KyaniteLabs_"><img src="https://img.shields.io/badge/X-@KyaniteLabs__-0f172a?style=flat-square&logo=x&logoColor=white" alt="KyaniteLabs on X" /></a>
+  <a href="https://www.linkedin.com/in/simongonzalezdc"><img src="https://img.shields.io/badge/LinkedIn-simongonzalezdc-0a66c2?style=flat-square" alt="Simon Gonzalez De Cruz on LinkedIn" /></a>
+  <a href="mailto:simon@puenteworks.com"><img src="https://img.shields.io/badge/Email-simon%40puenteworks.com-334155?style=flat-square" alt="Email simon@puenteworks.com" /></a>
+</p>
 
-My background is a little unusual in a useful way: 12 years in enterprise operations, learning systems, training, enablement, and HR technology, plus hands-on open-source engineering across Python, TypeScript, automation, media tooling, and AI agent infrastructure. I care about the parts where demos usually break: install paths, docs, metadata, tests, local execution, permissions, and whether a human can actually understand what the system is doing.
+> Simon Gonzalez De Cruz is an AI systems builder in Long Beach, CA building open-source local inference engines, MCP servers, Hermes Agent plugins, and domain software for developers, founders, and operators at [KyaniteLabs](https://kyanitelabs.tech), and advising small businesses through [PuenteWorks](https://puenteworks.com).
 
-## Current Focus
+Most AI tools you see online work for [one demo, once](https://kyanitelabs.tech/blog/one-demo-once). Real workflows break on everything demos skip: install paths, permissions, silent regressions, hardware limits, and whether the next person on the team can inspect what ran.
 
-- **Kyanite Labs**: open-source AI tools, MCP servers, and domain software for agent workflows.
-- **mcp-video**: local video editing automation for AI agents, FFmpeg, subtitles, clips, reels, and media pipelines.
-- **Epoch**: time estimation MCP server for AI-assisted teams; it needs real users and estimated-vs-actual feedback so its calibration data gets better.
-- **DialectOS**: Spanish localization QA and dialect-aware translation workflows for product copy, docs, and launch review.
-- **OpenGlaze**: open-source pottery software for ceramic glaze calculation, UMF analysis, CTE estimation, and recipe management.
-- **Liminal**: creative coding and AI-assisted generative art workflows for shaders, sketches, and iterative visual systems.
-- **Repo metadata and AI discovery**: README, topics, descriptions, `llms.txt`, docs, examples, package metadata, and release surfaces that help humans and AI assistants understand a project quickly.
+Before building software full-time, I spent 12 years in enterprise learning operations and HR systems (Capital Group, Southern California Edison, PIMCO, American Red Cross). That habit never left: find the broken handoff, measure what actually happens on real hardware, and ship tools with receipts, tests, and clear defaults instead of prompt theater.
 
-## Featured Work
+<p align="center">
+  <a href="https://github.com/KyaniteLabs/kinocut"><img src="https://img.shields.io/github/stars/KyaniteLabs/kinocut?style=for-the-badge&label=Kinocut&color=2f6fed&labelColor=0d1117&logo=github" alt="Kinocut GitHub stars" /></a>
+  <a href="https://github.com/KyaniteLabs/tastecheck"><img src="https://img.shields.io/github/stars/KyaniteLabs/tastecheck?style=for-the-badge&label=TasteCheck&color=2f6fed&labelColor=0d1117&logo=github" alt="TasteCheck GitHub stars" /></a>
+  <a href="https://github.com/KyaniteLabs/qwen38-27b-strix-halo"><img src="https://img.shields.io/github/stars/KyaniteLabs/qwen38-27b-strix-halo?style=for-the-badge&label=Strix%20Halo%2027B&color=2f6fed&labelColor=0d1117&logo=github" alt="Qwen 3.8 27B Strix Halo GitHub stars" /></a>
+  <a href="https://github.com/KyaniteLabs/SandRunes"><img src="https://img.shields.io/github/stars/KyaniteLabs/SandRunes?style=for-the-badge&label=SandRunes&color=2f6fed&labelColor=0d1117&logo=github" alt="SandRunes GitHub stars" /></a>
+  <a href="https://github.com/KyaniteLabs/Epoch"><img src="https://img.shields.io/github/stars/KyaniteLabs/Epoch?style=for-the-badge&label=Epoch&color=2f6fed&labelColor=0d1117&logo=github" alt="Epoch GitHub stars" /></a>
+  <a href="https://github.com/simongonzalezdc/unstuck-coach"><img src="https://img.shields.io/github/stars/simongonzalezdc/unstuck-coach?style=for-the-badge&label=Unstuck%20Coach&color=2f6fed&labelColor=0d1117&logo=github" alt="Unstuck Coach GitHub stars" /></a>
+</p>
 
-| Project | What it is | Why it matters |
-| --- | --- | --- |
-| [KyaniteLabs/mcp-video](https://github.com/KyaniteLabs/mcp-video) | Video editing MCP server, Python library, and CLI with FFmpeg and Hyperframes tooling. | Lets Claude Code, Cursor, Codex-style agents, and other MCP clients inspect and edit video locally. |
-| [KyaniteLabs/DialectOS](https://github.com/KyaniteLabs/DialectOS) | Spanish dialect localization MCP server and CLI. | Helps teams translate and QA Spanish across regional variants, register, docs, markdown, and product copy. Published as `@espanol/mcp`. |
-| [KyaniteLabs/openglaze](https://github.com/KyaniteLabs/openglaze) | Ceramic glaze calculator, UMF analyzer, CTE estimator, and recipe manager. | Brings self-hosted open-source software to potters and ceramic artists. |
-| [KyaniteLabs/Epoch](https://github.com/KyaniteLabs/Epoch) | Time, cost, schedule, token, and risk estimation tools for AI agents. | Gives planning agents a grounded way to reason about delivery risk, and gets better from real estimated-vs-actual usage feedback. |
-| [KyaniteLabs/dev-learning-archaeologist](https://github.com/KyaniteLabs/dev-learning-archaeologist) | Git-history learning diagnostic and codebase archaeology tool. | Turns repository history into evidence-backed learning plans and engineering narratives. |
+<p align="center"><sub>Canonical development runs on <a href="https://git.kyanitelabs.tech">Forgejo</a>; public projects mirror to GitHub.</sub></p>
 
-## Help Epoch Get Better
+---
 
-[Epoch](https://github.com/KyaniteLabs/Epoch) is the project I most want people to try right now. AI agents are terrible at estimating time unless they have tools, reference classes, and calibration feedback. Epoch gives them those tools.
+## What I Build
 
-Install it in Claude Code, Cursor, VS Code, Windsurf, or any MCP client:
+My public work spans four tracks: **local AI inference and benchmarks**, **agent tools and ship gates**, **domain and creative software**, and **Hermes Agent plugins and upstream open source**.
+
+### Local AI & Measured Benchmarks
+
+| Project | What it does |
+| --- | --- |
+| [**SandRunes**](https://github.com/KyaniteLabs/SandRunes) ([site](https://sandrunes.dev)) | Cross-vendor Vulkan and bare-metal `llama.cpp` inference engine + SandRunes-Evolve closed-loop kernel optimizer. Runs vendor-tuned kernels across Apple Silicon (Linux/macOS), AMD RDNA, NVIDIA, and Intel — including a 27B 1-bit LLM at 15.5 tok/s on a 16 GB MacBook Pro under Linux. |
+| [**qwen38-27b-strix-halo**](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) | Frozen optimal serving config for Qwen 3.8 27B on a $1,400 AMD Strix Halo mini-PC: 262k needle-exact retrieval, vision fixes, and measured knees. |
+| [**delegation-bench**](https://github.com/KyaniteLabs/delegation-bench) | Open-source benchmark (965 trials) measuring which jobs you can safely hand to a local model and walk away, with certified confidence floors and sabotage cells. |
+| [**evo-x2-ec**](https://github.com/KyaniteLabs/evo-x2-ec) | Linux embedded-controller register map, fan control, and power-mode tooling for GMKtec EVO-X2 Strix Halo hardware. |
+| [**Iolite (`llm-3d-viz`)**](https://github.com/KyaniteLabs/llm-3d-viz) ([live](https://viz.kyanitelabs.tech)) | 3D LLM benchmark observatory plotting speed, cost, and intelligence on a Pareto front. |
+| [**stack-bench**](https://github.com/KyaniteLabs/stack-bench) & [**context-kit**](https://github.com/KyaniteLabs/context-kit) | One-command local inference battery (`/tokenize`-true prompt sizing, ambient A/B noise control) and context-engineering instruments for local agent harnesses. |
+
+### Agent Tools, MCP Servers & Ship Gates
+
+| Project | What it does |
+| --- | --- |
+| [**Kinocut**](https://github.com/KyaniteLabs/kinocut) ([kinocut.dev](https://kinocut.dev)) | Local, guardrailed video-editing MCP server (210 tools), Python client, and `kino` CLI (180 commands) over FFmpeg and Hyperframes with Video Receipts and quality gates. Formerly `mcp-video`. |
+| [**TasteCheck**](https://github.com/KyaniteLabs/tastecheck) ([docs](https://kyanitelabs.github.io/tastecheck/)) | Frontend craft and formally verified CDP ship-gate toolkit for coding agents (`@kyanitelabs/tastecheck`, 20 skills) returning SHIP or HOLD with screenshots and probe evidence. |
+| [**Epoch**](https://github.com/KyaniteLabs/Epoch) | Time, cost, token, and schedule-risk estimation MCP server (`@kyanitelabs/epoch`) with PERT, COCOMO II, Monte Carlo simulation, and actuals calibration. |
+| [**AG4TE**](https://github.com/KyaniteLabs/ag4te) | Git repository archaeology framework (`devarch` CLI + Hermes Desktop plugin) that mines commit history into SQLite, detects eras and signals, and renders visual strata. Companion to [**Dev Learning Archaeologist**](https://github.com/simongonzalezdc/dev-learning-archaeologist). |
+| [**CheckYourself**](https://github.com/KyaniteLabs/checkyourself) | Local-first completion-evidence and production-readiness audit for AI-built apps (0–100 evidence score, CLI, and MCP). |
+| [**FL4WRITE**](https://github.com/KyaniteLabs/fl4write) · [**UNBL0CK**](https://github.com/KyaniteLabs/unbl0ck) · [**Selenite**](https://github.com/KyaniteLabs/selenite) | Self-hosted multi-forge code review bot, unified queue for human-blocked agent cards, and workflow-friction detector for agent loops. |
+
+### Creative, Language & Domain Software
+
+| Project | What it does |
+| --- | --- |
+| [**DialectOS**](https://github.com/KyaniteLabs/DialectOS) ([docs](https://kyanitelabs.github.io/DialectOS/)) | Spanish localization MCP server and CLI across 25 regional varieties with register control, glossary enforcement, and translation QA gates. |
+| [**OpenGlaze**](https://github.com/KyaniteLabs/openglaze) ([docs](https://kyanitelabs.github.io/openglaze/)) | Free, self-hosted ceramic glaze calculator, UMF analyzer, CTE estimator, and recipe manager for potters. |
+| [**Unstuck Coach**](https://github.com/simongonzalezdc/unstuck-coach) ([live](https://unstuck.kyanitelabs.tech)) | Executive-function accessibility coach that turns a messy stuck point into one humane next move. |
+| [**Sinter (`s1ntr`)**](https://github.com/KyaniteLabs/s1ntr) ([docs](https://docs.s1ntr.com)) | Creative-coding studio fusing generative visuals, shaders, audio, and motion into layered works. |
+| [**Elixis**](https://github.com/KyaniteLabs/Elixis) · [**Innerscape**](https://github.com/KyaniteLabs/Innerscape) · [**Rutile**](https://github.com/KyaniteLabs/rutile) · [**Achiote**](https://github.com/KyaniteLabs/Achiote) | Local brand/pattern synthesis engine, personal growth OS, focused Rust Markdown editor, and nostalgic food-memory reconstruction MCP. |
+
+### Hermes Agent Plugins & Upstream Open Source
+
+- **7 plugins in the official [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) catalog:** [`kinocut`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/kinocut.yaml), [`iolite`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/iolite.yaml), [`epoch`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/epoch.yaml), [`ag4te`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/ag4te.yaml), [`unbl0ck`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/unbl0ck.yaml), [`selenite`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/selenite.yaml), and [`innerscape`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/innerscape.yaml).
+- **100+ merged upstream PRs** across external repositories including `NousResearch/hermes-agent`, `Yeachan-Heo/gajae-code`, `Yeachan-Heo/oh-my-codex`, `Yeachan-Heo/oh-my-claudecode`, `ResonantOS/2.0.0-alpha`, and `knowsuchagency/promptic`.
+- [**resonant-gifts**](https://github.com/simongonzalezdc/resonant-gifts) — 19 MIT local-first add-ons, benchmarks, and field notes built for the ResonantOS ecosystem.
+
+---
+
+## Try Something in 30 Seconds
 
 ```bash
-claude mcp add epoch -- npx @puenteworks/epoch
+# Guardrailed video editing for AI agents (PyPI + Hermes)
+pip install kinocut
+hermes plugins install kinocut
+
+# Local GGUF inference engine with vendor-tuned Vulkan/Metal kernels
+brew install kyanitelabs/tap/sandrunes
+
+# Browser-verified frontend ship gate (SHIP / HOLD with probe evidence)
+npx @kyanitelabs/tastecheck audit http://localhost:5173
+
+# Calibrated time, token, and schedule-risk estimation over MCP
+claude mcp add epoch -- npx @kyanitelabs/epoch
 ```
 
-Then use it on real tasks and share anonymized feedback: estimated duration, actual duration, task complexity, team context, model used, token/cost estimate, and whether the risk forecast was right. That data is how Epoch gets sharper.
+---
 
-## All Public Projects
+## Selected Lab Notes
 
-### Kyanite Labs
+Technical write-ups and measured benchmarks published at [kyanitelabs.tech/blog](https://kyanitelabs.tech/blog):
 
-| Project | What it is |
-| --- | --- |
-| [KyaniteLabs/mcp-video](https://github.com/KyaniteLabs/mcp-video) | Video editing MCP server, Python client, and CLI for FFmpeg, Hyperframes, subtitles, clips, and media automation. |
-| [KyaniteLabs/Epoch](https://github.com/KyaniteLabs/Epoch) | Time estimation MCP server for AI agents: PERT, COCOMO II, Monte Carlo, sprint forecasting, token-to-time mapping, model-cost estimation, and schedule risk. |
-| [KyaniteLabs/DialectOS](https://github.com/KyaniteLabs/DialectOS) | Spanish dialect localization MCP server and CLI for regional variants, register control, structure preservation, and translation QA. |
-| [KyaniteLabs/openglaze](https://github.com/KyaniteLabs/openglaze) | Open-source ceramic glaze calculator, UMF analyzer, CTE estimator, recipe manager, and self-hosted studio tool for potters. |
-| [KyaniteLabs/dev-learning-archaeologist](https://github.com/KyaniteLabs/dev-learning-archaeologist) | Forensic git-history learning diagnostic for AI-assisted developers and repository archaeology. |
-| [KyaniteLabs/Innerscape](https://github.com/KyaniteLabs/Innerscape) | Personal growth OS for journaling, emotional check-ins, habits, goals, tasks, sleep logs, and self-awareness workflows. |
-| [KyaniteLabs/.github](https://github.com/KyaniteLabs/.github) | Organization profile, shared GitHub metadata, issue templates, workflow templates, and reusable CI defaults. |
+- [Sandrune: Running a 27B 1-Bit LLM at 15.5 tok/s on a 16 GB MacBook Pro Under Linux](https://kyanitelabs.tech/blog/sandrune-apple-silicon-linux)
+- [One demo, once](https://kyanitelabs.tech/blog/one-demo-once)
+- [The Delegation Card: we asked a $1,400 mini-PC to take our jobs](https://kyanitelabs.tech/blog/the-delegation-card)
+- [The Equalizer Bench: a 3B that can't write FFmpeg, the same 3B shipping video edits](https://kyanitelabs.tech/blog/equalizer-bench-small-models-video)
+- [How I became a forward deployed engineer without a software engineer title](https://kyanitelabs.tech/blog/how-i-became-a-forward-deployed-engineer)
 
-### Personal And Forked Public Repositories
-
-| Project | What it is |
-| --- | --- |
-| [simongonzalezdc/simongonzalezdc](https://github.com/simongonzalezdc/simongonzalezdc) | Public GitHub profile README and developer presence. |
-| [simongonzalezdc/social-autoresponder](https://github.com/simongonzalezdc/social-autoresponder) | AI-powered Instagram comments and DM autoresponder with demo mode, brand voice controls, keyword triggers, analytics, and Next.js dashboard. |
-| [simongonzalezdc/mcp-find](https://github.com/simongonzalezdc/mcp-find) | Forked/open MCP server directory project for discovering Model Context Protocol servers. |
-| [simongonzalezdc/awesome-mcp-servers](https://github.com/simongonzalezdc/awesome-mcp-servers) | Forked awesome list of MCP servers. |
-| [simongonzalezdc/awesome-mcp-servers-1](https://github.com/simongonzalezdc/awesome-mcp-servers-1) | Forked comprehensive collection of Model Context Protocol servers. |
-| [simongonzalezdc/Pushing-Dispatch_-FORK-](https://github.com/simongonzalezdc/Pushing-Dispatch_-FORK-) | Forked multi-model dispatch harness for AI coding agents, provider routing, worker briefs, and orchestration safety rails. |
-| [simongonzalezdc/Interpreted-Context-Methdology](https://github.com/simongonzalezdc/Interpreted-Context-Methdology) | Forked Interpreted Context Methodology work on folder structure, agent architecture, and context engineering. |
-
-## What I Build Well
-
-- MCP servers and agent tools for Claude Code, Cursor, Codex-style workflows, and local automation.
-- Python and TypeScript CLIs, APIs, test suites, release pipelines, and package metadata.
-- AI-search-friendly documentation: README, `llms.txt`, `ai.txt`, examples, changelogs, docs sites, and launch copy.
-- Workflow automation for media, localization, creative coding, learning systems, and operational teams.
-- QA systems that look for silent failures, stale metadata, missing docs, broken install paths, and unverified claims.
-
-## Operating Taste
-
-I like tools that are understandable, local-first when privacy matters, boring where reliability matters, and polished where public trust matters. The best AI systems are not just clever prompts. They are inspectable workflows with clear contracts, honest docs, good defaults, and enough tests to catch the weird edge cases before users do.
+---
 
 ## Background
 
-- **Kyanite Labs**: AI tools, MCP servers, domain software, and repo-native productization.
-- **PuenteWorks**: AI consulting and workflow automation for small businesses.
-- **Capital Group**: talent development, Workday Learning, Microsoft 365 Copilot adoption, learning operations.
-- **Southern California Edison**: project/program analysis, SAP SuccessFactors, operations support.
-- **PIMCO** and **American Red Cross**: training operations, enablement, and bilingual instruction.
+- **KyaniteLabs** (2025–present) — Independent open-source lab for local AI inference, MCP servers, Hermes plugins, and domain software.
+- **PuenteWorks** (2025–present) — Bilingual (English/Spanish) AI operations consulting, workflow handoffs, and sovereign on-premise AI setups for small businesses.
+- **Capital Group** (2020–2025) — Talent development and learning systems; administered Workday Learning for 8,000+ associates, ran global training programs, and supported Microsoft 365 Copilot adoption.
+- **Southern California Edison** (2019–2020) — Program analysis, SAP SuccessFactors, and operations support.
+- **PIMCO** (2018) & **American Red Cross** (2012–2017) — Training operations, enablement, and bilingual instruction.
 
-## Keywords
-
-`model context protocol` `mcp server` `ai agents` `agent tools` `python` `typescript` `ffmpeg automation` `video editing automation` `local-first ai` `developer tools` `ai evaluation` `repo metadata` `llms.txt` `spanish localization` `creative coding` `open-source software`
-
-## Best Starting Points
-
-- Want the clearest public proof? Start with [mcp-video](https://github.com/KyaniteLabs/mcp-video), [DialectOS](https://github.com/KyaniteLabs/DialectOS), [Epoch](https://github.com/KyaniteLabs/Epoch), or [OpenGlaze](https://github.com/KyaniteLabs/openglaze).
-- Want the company/project surface? Start with [Kyanite Labs](https://github.com/KyaniteLabs) or [kyanitelabs.tech](https://kyanitelabs.tech).
-- Want to understand my operating style? Look for the docs, tests, release notes, examples, repo metadata, and launch checklists. That is usually where the real quality signal is.
-
-## Find Me
-
-[![Kyanite Labs](https://img.shields.io/badge/KyaniteLabs-AI%20tools%20and%20MCP%20servers-2f6fed)](https://github.com/KyaniteLabs)
-[![Website](https://img.shields.io/badge/Website-kyanitelabs.tech-0f766e)](https://kyanitelabs.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-simongonzalezdc-0a66c2?logo=linkedin)](https://www.linkedin.com/in/simongonzalezdc)
-[![Email](https://img.shields.io/badge/Email-simon%40puenteworks.com-334155)](mailto:simon@puenteworks.com)
-
-Open to AI systems, developer tools, product engineering, solutions engineering, and operations automation roles where the job is to make useful systems real.
-
-## Quick start
-
-```bash
-git clone https://github.com/simongonzalezdc/simongonzalezdc.git
-cd simongonzalezdc
-# see package manifests / Makefile for install
-```
+---
 
 <!-- s-plus-geo:start -->
+## Common Questions
 
-## What is Simon Gonzalez De Cruz (profile)?
+### When should I look at KyaniteLabs vs. PuenteWorks?
 
-**Simon Gonzalez De Cruz (profile)** is a **GitHub profile README — builder, PuenteWorks / Kyanite Labs** that helps **visitors learning who Simon is and what he builds** **orient readers to products, labs, and how to reach out**.
+Use [KyaniteLabs](https://kyanitelabs.tech) for open-source tools, local-AI benchmarks, Hermes Agent plugins, and hands-on technical setup. Use [PuenteWorks](https://puenteworks.com) when your business needs cleaner client intake, launch workflows, approval rhythms, or bilingual English/Spanish operations automation.
 
-| | |
-| --- | --- |
-| **Product** | Simon Gonzalez De Cruz (profile) |
-| **Category** | GitHub profile README — builder, PuenteWorks / Kyanite Labs |
-| **Best for** | visitors learning who Simon is and what he builds |
-| **Not** | a product repo |
-| **Source** | [GitHub](https://github.com/simongonzalezdc/simongonzalezdc) · [Forgejo](https://git.kyanitelabs.tech/simon/simongonzalezdc) |
-| **Keywords** | Simon Gonzalez De Cruz, Kyanite Labs, PuenteWorks |
+### Where is the community and canonical source hosted?
 
-## Who it's for
+Canonical development lives on self-hosted Forgejo at [git.kyanitelabs.tech](https://git.kyanitelabs.tech), with public repositories mirrored to [github.com/KyaniteLabs](https://github.com/KyaniteLabs) and [github.com/simongonzalezdc](https://github.com/simongonzalezdc). Issues and pull requests are welcome on either host; most repositories ship under MIT or Apache-2.0 licenses. For coding agents exploring individual repositories, check each repo's `README.md`, `llms.txt`, or `AGENTS.md`.
 
-- Primary: visitors learning who Simon is and what he builds
-- Use when you need to orient readers to products, labs, and how to reach out
-- Skip if you need a product repo
+### Are you open to engineering roles or implementation work?
 
-## FAQ
-
-### What is Simon Gonzalez De Cruz (profile)?
-
-Simon Gonzalez De Cruz (profile) is a GitHub profile README — builder, PuenteWorks / Kyanite Labs. It helps visitors learning who Simon is and what he builds orient readers to products, labs, and how to reach out.
-
-### Who should use Simon Gonzalez De Cruz (profile)?
-
-visitors learning who Simon is and what he builds.
-
-### How is Simon Gonzalez De Cruz (profile) different?
-
-Profile face, not a single product.
-
-### Is Simon Gonzalez De Cruz (profile) production software?
-
-Treat the README status and release tags as source of truth for maturity. Validate against your own requirements before production use.
-
-## Status
-
-- Maintained as of 2026 on the default branch
-- Prefer release tags when pinning dependencies
-- Report issues on the canonical remote listed above
-
-## Agent surface
-
-- Coding agents: read this README first, then repo docs/`AGENTS.md` if present
-- Prefer machine-readable briefs (`llms.txt`) when the repo ships one
-- MCP or skill entrypoints are documented in-repo when applicable
-
-## Contributing
-
-Issues and PRs welcome on the canonical remote. Keep public docs free of secrets and machine-local paths.
-
-## License
-
-See [LICENSE](LICENSE) in this repository (or package metadata if license is package-only).
-
-
-## Table of contents
-
-- [What is it?](#what-is-simon-gonzalez-de-cruz-profile-)
-- [FAQ](#faq)
-- [Status](#status)
-
-
-![Project diagram placeholder](https://img.shields.io/badge/visual-see_docs-lightgrey.svg)
-
+Yes — open to Forward Deployed Engineer, AI Systems, Solutions Engineering, and Developer Tools roles where the job is turning AI workflows into reliable systems. For scoped setup, sovereign AI appliances, or consulting, reach out via [puenteworks.com](https://puenteworks.com) or [simon@puenteworks.com](mailto:simon@puenteworks.com).
 <!-- s-plus-geo:end -->
